@@ -1,0 +1,6 @@
+
+console.log("Welcome to Kishan Dutta's Digital World!");
+
+document.addEventListener("DOMContentLoaded", () => {
+    console.log("Portfolio website loaded successfully!");
+});
